@@ -24,7 +24,7 @@ curl -X 'POST' \
   'http://localhost:8080/images/upload' \
   -H 'accept: */*' \
   -H 'Content-Type: multipart/form-data' \
-   -u "user:password" \
+   -u "user:2b604304-0f96-4ec8-ba27-57a03764b0ef" \
    -F 'file=@Booth.jpg'
 
 curl -v -X 'DELETE' \
